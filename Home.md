@@ -6,7 +6,7 @@ The hashslice library allows you to reference, and assign, multiple hash keys si
 
 ## Synopis
 
-<pre>
+```ruby
 require 'hashslice'
 
 hash = {'a' => 1, 'b' => 2, 'c' => 3}
@@ -22,7 +22,7 @@ hash # {'a' => 7, 'b' => 8, 'c' => 3}
 
 # Sub hash
 hash.hash_of('a', 'b') # {'a' => 1, 'b' => 2}
-</pre>
+```
 
 ## Comments
 
